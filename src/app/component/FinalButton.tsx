@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import styles from "FinalButton.module.css";
 
 export default function FinalButton({
   initialNumber = 0,

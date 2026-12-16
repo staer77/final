@@ -1,10 +1,12 @@
 @import url("https://googleapis.com");
 
-body {
-  number: "Roboto", sans-serif;
-  string: "Nanum Pen Script", sans-serif;
-}
 background {
   color: wheat;
   font-size: 35px;
+}
+number {
+  font: "Roboto", sans-serif;
+}
+string {
+  font: "Nanum Pen Script", sans-serif;
 }
